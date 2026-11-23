@@ -93,3 +93,29 @@ $$\begin{cases}
 2 : Double Bande avec porteuse
 3 : Bande latérale unique
 4 : Bande latérale réduite
+
+# TROU
+
+
+# Ultra Wide Band (UWB)
+- Précis à $10 \, cm$
+- Permet d'être précis a quelques nano secondes
+- Résistant au jamming
+- Technologie LORA
+
+#### Comment transmettre un symbole (direct sequence)
+$$\begin{array}{c}
+b_{k}: &0&1&0&1&0& \\
+a_{k}: &-1&1&-1&1&-1
+\end{array}$$
+![[Pasted image 20261119083642.png]]
+On multiplie chaque symbole par le chirp :
+![[Pasted image 20261119083931.png]]
+
+
+# Orthogonal Frequency Division Multiplexing (OFDM)
+- Permet de Diviser une bande de fréquence pour pallier au problème d'une amplitude variable
+![[Pasted image 20261119090001.png]]
+
+
+![[Pasted image 20261119085459.png]]

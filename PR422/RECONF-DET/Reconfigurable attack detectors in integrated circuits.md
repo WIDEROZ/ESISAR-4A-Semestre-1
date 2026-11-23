@@ -16,3 +16,7 @@ Il existe des techniques de reconfigurations communes à tous les capteurs.
 
 
 Une partie par personne. 
+
+
+# Plan
+###

@@ -215,3 +215,76 @@ $$\boxed{H(z) = \frac{1-\alpha}{1-\alpha z^{-1}}}$$
 
 #### Question 2
 $$H(f) = \frac{1-\alpha}{1-\alpha e^{ -2 \pi jfT }}$$
+
+
+
+# Exercice 8
+#### Question 5
+Simple précision ($32$ bits) : 
+23 bits de mantisse
+8 d'exposant
+1 bit de signe
+
+Intervalle de variation : $[- 1.1\dots 1 \times \times 2^{-127}, 1.1\dots 1 \times 2^{127}]$
+
+Double précision ($64$ bits) : 
+52 bits de mantisse
+11 d'exposant
+1 bit de signe
+
+Intervalle de variation : $[- 1.1\dots 1 \times \times 2^{-2047}, 1.1\dots 1 \times 2^{2047}]$
+
+#### Question 6
+0.5
+Q1.15 : 
+$$0.1000000000000000$$
+Float : 
+$$0 \, 01110 \, 0000000000$$
+
+-0.75
+Q1.15 : 
+$$1.010000000000000$$
+Float : 
+$$1 \, 01110 \, 1000000000$$
+
+
+1.89
+Q1.15 : Pas possible
+Float : 
+$$1 \, 01111 \, 1110010000 = 1.890625$$
+$$1 \, 01111 \, 111 000 1111 = 1.88964844$$
+
+0.75
+Q1.15 : 
+$$0.110000000000000$$
+Float : 
+$$0 \, 01110 \, 1000000000$$
+# Exercice 9
+#### Question 1
+Q1.15 :
+1 bit : partie entière
+15 bits  partie fractionnaire
+
+intervalle : $[-1, 1[$
+
+#### Question 2
+$$y(n) = 0.5 x(n) + x(n-1) + 0.5x(n-2)$$
+
+#### Question 3
+On prend le pire cas pour $x(n)$ (le nombre maximal en Q1.15) : 
+$$x(n) = 011111\dots$$
+Alors, comme le nombre de bits de $0.5x(n)+0.5x(n-2)$ est égal au nombre de bits de $x(n-1)$.
+Ainsi, il faudrait un bit de plus. 
+$S=1$
+
+$$\boxed{S = \left\lceil \log_{2}\left( \sum_{i = 0}^{M} \left| b_{i}\right| \right) \right\rceil = 1}$$
+
+#### Question 4
+NON
+
+#### Question 5
+Soit $x \in Q_{1, 15}$, 
+On pose :
+$$x = x_{1}.x_{2}\dots x_{16} = (-2^{0})^{x_{1}}.(x_{2}  2^{-1} + x_{3} 2^{-2}+\dots + x_{16} 2^{-15})$$
+Alors, si on shift a droite : 
+$$x = x_{1}.x_{1}\dots x_{16}$$
