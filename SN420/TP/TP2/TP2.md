@@ -99,5 +99,3 @@ page 225 : 20.1.1 - GPIO_InitTypeDef
 | uint32_t | Speed | GPIO_SPEED_LOW      |
 
 36.1.11
-
-

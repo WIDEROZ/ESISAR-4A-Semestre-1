@@ -9,6 +9,8 @@
 Source :
 UM1724 : Chapitre 6.11, Table 12, p39
 
+#### 2 - Chronogramme
+![[Pasted image 20261123083742.png]]
 
 #### 3 - Configuration des broches du microcontrôleur et résistances de pull-up
 Le manomètre indique que SCL et SDA requièrent des résistances de pull-up externes et recommande une valeur comprise entre $2,2 kΩ$ et $10 kΩ$.
@@ -48,7 +50,7 @@ Chaque axe est fourni sur deux registres de 8 bits. Ce qui conne un mot de $16$ 
 | Nom  | Adresse | Contenu |
 | ---- | ------: | ------- |
 | DXRA |  `0x03` | X MSB   |
-| DXRB |  `0x04` | X LSB   |
+| DXRB | `90x04` | X LSB   |
 | DZRA |  `0x05` | Z MSB   |
 | DZRB |  `0x06` | Z LSB   |
 | DYRA |  `0x07` | Y MSB   |
@@ -74,4 +76,9 @@ HMC5883L : Table 9, page 13
 La procédure proposée dans la section précédente ci-dessus reprend le mode continu, en remplaçant la valeur CRB `0xA0` de l'exemple par `0x00` pour obtenir la sensibilité maximale du tableau de gain.
 
 HMC5883L :  page 18
+
+# II - Acquisition simple
+#### 4.
+La configuration s'est faire automatiquement
+User manual HAL : Chapter 7.2.2
 
