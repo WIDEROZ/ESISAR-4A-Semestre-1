@@ -18,6 +18,10 @@ Il existe des techniques de reconfigurations communes à tous les capteurs.
 Une partie par personne. 
 
 
+<<<<<<< HEAD
+# Plan
+###
+=======
 
 # Plan
 ### I - Hardware Attacks
@@ -72,3 +76,4 @@ Comment : Not canonical for the first part but can be useful for part II
 
 #### III - Reconfigurable detectors
 
+>>>>>>> origin/main

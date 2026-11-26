@@ -1,0 +1,87 @@
+{
+  "type": "excalidrawlib",
+  "version": 2,
+  "source": "https://github.com/zsviczian/obsidian-excalidraw-plugin/releases/tag/2.27.3",
+  "libraryItems": [
+    {
+      "id": "sSmAKfxte095dTSE2lD7Y",
+      "status": "unpublished",
+      "elements": [
+        {
+          "id": "qnuYsA1nacEfy532xrpk-",
+          "type": "rectangle",
+          "x": 642.0386637434024,
+          "y": -34.769499993170356,
+          "width": 160.05859375,
+          "height": 85,
+          "angle": 0,
+          "strokeColor": "#1e1e1e",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 0,
+          "opacity": 100,
+          "groupIds": [],
+          "frameId": null,
+          "index": "b08",
+          "roundness": null,
+          "seed": 1013250026,
+          "version": 1190,
+          "versionNonce": 296157482,
+          "isDeleted": false,
+          "boundElements": [
+            {
+              "type": "text",
+              "id": "DR6x2ceS"
+            }
+          ],
+          "updated": 1795188747678,
+          "link": null,
+          "locked": false,
+          "hasTextLink": false
+        },
+        {
+          "id": "DR6x2ceS",
+          "type": "text",
+          "x": 652.7580317243594,
+          "y": -4.769499993170356,
+          "width": 138.61985778808594,
+          "height": 25,
+          "angle": 0,
+          "strokeColor": "#1e1e1e",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 0,
+          "opacity": 100,
+          "groupIds": [],
+          "frameId": null,
+          "index": "b09",
+          "roundness": null,
+          "seed": 1704094378,
+          "version": 207,
+          "versionNonce": 1883327466,
+          "isDeleted": false,
+          "boundElements": [],
+          "updated": 1795188747678,
+          "locked": false,
+          "text": "Services Cloud",
+          "rawText": "Services Cloud",
+          "fontSize": 20,
+          "fontFamily": 5,
+          "textAlign": "center",
+          "verticalAlign": "middle",
+          "containerId": "qnuYsA1nacEfy532xrpk-",
+          "originalText": "Services Cloud",
+          "autoResize": true,
+          "lineHeight": 1.25,
+          "labelPosition": null,
+          "hasTextLink": false
+        }
+      ],
+      "created": 1795188750636
+    }
+  ]
+}
