@@ -73,5 +73,5 @@ HMC5883L : Table 9, page 13
 
 La procédure proposée dans la section précédente ci-dessus reprend le mode continu, en remplaçant la valeur CRB `0xA0` de l'exemple par `0x00` pour obtenir la sensibilité maximale du tableau de gain.
 
-HMC5883L :  page 18
+HMC5883L :  page 18 
 
